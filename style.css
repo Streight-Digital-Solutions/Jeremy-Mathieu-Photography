@@ -48,6 +48,24 @@ a{
         color: var(--primary);
     }
 }
+.purchase-btn{
+    border-radius: 2vw;
+    border:none;
+    background: #4c4c4c;
+    font-size: 1vw;
+    display:block;
+    padding:0;
+    text-align: center;
+    justify-content: center;
+    margin:0vw auto;
+    width: 50%;
+    font-family: var(--main);
+    transition: background 2s;
+    &:hover{
+        background: #838383;
+
+    }
+}
 .name{
     font-size: 5vw;
     margin:2vw;
@@ -368,5 +386,10 @@ svg{
 
         }
     
+    }
+    .purchase-btn{
+        display:block;
+        width: 90%;
+        
     }
 }

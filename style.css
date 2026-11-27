@@ -1,6 +1,6 @@
 :root{
     /* COLORS */
-    --primary:#ab8a05;
+    --primary:#6b5600;
     --secondary:#696a64;
     --tertiary:#000000;
 
@@ -42,6 +42,33 @@ nav{
     }
 }
 
+.name{
+    font-size: 5vw;
+    margin:2vw;
+    font-family: var(--main);
+    color: var(--secondary);
+    &:hover{
+        color: var(--primary);
+    }
+    animation: fadeup 4s forwards;
+}
+.role-wrapper{
+    display: flex;
+    height: 6vw;
+    align-items: center;
+    width:70%;
+}
+.pipe{
+    font-size: 4vw;
+    color: var(--secondary);
+}
+.role-title{
+    display: flex;
+    &:hover{
+        color: var(--primary)
+    }
+}
+
 h1{
     font-size: 5vw;
     margin:2vw;
@@ -72,6 +99,7 @@ h1{
     width: 100%;
     padding:5vw 0vw;
     z-index: 0;
+
 }
 .profile-details{
     width:50%;
@@ -95,7 +123,10 @@ h1{
 }
 .award{
     p{
+        background: #0000004b;
+        border-radius: 5vw;
         font-size: 2vw;
+        margin:1vw;
         padding:0vw 4vw;
         color:var(--primary);
     }
@@ -119,7 +150,6 @@ h1{
 .image-description{
     margin: auto;
     font-size:1.5vw;
-    font-family: var(--third);
     padding:2vw;
     color: var(--secondary);
 }
@@ -181,5 +211,81 @@ svg{
     }
     100%{
         opacity:1;
+    }
+}
+
+@keyframes fadeup {
+    0%{
+        transform: translateY(50%);
+        opacity: 0.5;
+    }
+    100%{
+        opacity:1;
+    }
+}
+
+@media screen and (max-width:600px){
+    .profile-quote{
+        h1{
+            font-size: 10vw;
+            font-family: var(--second);
+            color:var(--secondary)
+        }
+        h2{
+            margin:8vw;
+            font-size: 3vw;
+            color:#6b6b6b;
+        }
+        position: absolute;
+        width: 100%;
+        padding:5vw 0vw;
+        z-index: 0;
+
+    }
+    .profile-img{
+        height:50%
+    }
+ 
+    .role-wrapper{
+        display: flex;
+        height: 6vw;
+        /* align-items: center; */
+        width:100%;
+    }
+    .profile-details{
+        p{
+            font-size: 3vw;
+        }
+        width: 90%;
+    }
+
+    .pipe{
+        padding: 0%;
+        font-size: 4vw;
+        color: var(--secondary);
+    }
+
+    .awards-section{
+        position:absolute;
+        top:39%;
+
+    }
+    .role-title{
+        padding: 0%;
+        width: fit-content;
+        display: flex;
+        &:hover{
+            color: var(--primary)
+        }
+    }
+    .gallery-card{
+        display:block;
+    }
+    .gallery-img{
+        width:100%;
+        height:50%
+    }
+    p{
+        font-size:4vw;
     }
 }

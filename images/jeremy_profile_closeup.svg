@@ -19,30 +19,6 @@
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs1">
-    <linearGradient
-       id="linearGradient4"
-       inkscape:collect="always">
-      <stop
-         style="stop-color:#000000;stop-opacity:1;"
-         offset="0"
-         id="stop4" />
-      <stop
-         style="stop-color:#000000;stop-opacity:0;"
-         offset="1"
-         id="stop5" />
-    </linearGradient>
-    <linearGradient
-       id="linearGradient2"
-       inkscape:collect="always">
-      <stop
-         style="stop-color:#6b5600;stop-opacity:0;"
-         offset="0"
-         id="stop2" />
-      <stop
-         style="stop-color:#000000;stop-opacity:1;"
-         offset="1"
-         id="stop3" />
-    </linearGradient>
     <filter
        style="color-interpolation-filters:sRGB"
        inkscape:label="Greyscale"
@@ -87,16 +63,6 @@
          x="2.8507113"
          y="73.182533" />
     </clipPath>
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient2"
-       id="radialGradient3"
-       cx="1014.3408"
-       cy="227.90237"
-       fx="1014.3408"
-       fy="227.90237"
-       r="72"
-       gradientUnits="userSpaceOnUse" />
     <clipPath
        clipPathUnits="userSpaceOnUse"
        id="clipPath3">
@@ -107,16 +73,6 @@
          cy="239.58058"
          cx="1018.5963" />
     </clipPath>
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient4"
-       id="radialGradient5"
-       cx="1014.3408"
-       cy="227.90237"
-       fx="1014.3408"
-       fy="227.90237"
-       r="72"
-       gradientUnits="userSpaceOnUse" />
   </defs>
   <sodipodi:namedview
      id="namedview1"
@@ -157,14 +113,6 @@
        height="330.88852"
        x="18.513638"
        y="-93.656647" />
-    <rect
-       style="fill:url(#radialGradient3);fill-opacity:0.246154;stroke:url(#radialGradient5);stroke-width:1.00199"
-       id="rect2"
-       width="144"
-       height="144"
-       x="942.34082"
-       y="155.90237"
-       ry="0" />
     <circle
        style="fill:#3c3000;fill-opacity:0.486391;stroke-width:0.914312"
        id="path1"

@@ -1,0 +1,132 @@
+:root{
+    /* COLORS */
+    --primary:#ab8a05;
+    --secondary:#696a64;
+    --tertiary:#000000;
+
+    /* FONTS */
+    --main:"Castoro Titling", serif;
+    --second:"WindSong", serif;
+    --third:"Arial", serif;
+     
+}
+
+body,
+html{
+    padding:0;
+    margin:0;
+    height:100%;
+    background-image: linear-gradient(#000000,#4c4c4c);
+}
+nav{
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height:10vw;
+    background: linear-gradient(#000000,#171616,#000000);
+    a{
+        
+        padding:2vw;
+        font-size: 3vw;
+        font-family: var(--headings);
+        color: var(--primary);
+        margin:1vw;
+        width:fit-content;
+        height:fit-content;
+        transition: 1s;
+        &:hover{
+            border-bottom: 1px solid #ab8a05;
+            color: var(--secondary);
+        }
+    }
+}
+
+h1{
+    margin:2vw;
+    font-family: var(--main);
+    color: var(--secondary);
+}
+/* IMAGES */
+.icon{
+    height:7vw;
+    width:7vw;
+}
+.profile-img{
+    width: 100%;
+    z-index: -1;
+}
+.profile-quote{
+    h1{
+        font-size: 6vw;
+        font-family: var(--second);
+        color:var(--secondary)
+    }
+    h2{
+        margin:2vw;
+        font-size: 3vw;
+        color:#6b6b6b;
+    }
+    position: absolute;
+    width: 100%;
+    padding:5vw 0vw;
+    z-index: 0;
+}
+.profile-details{
+    width:50%;
+    padding:2vw;
+    margin: 2vw;
+    background: #00000065;
+    position:absolute;
+    z-index: 1;
+    p{
+        color:var(--secondary);
+    }
+}
+.awards-section{
+    display: flex;
+    margin:4vw;
+    top:60vh;
+    position: absolute;
+    width:100%;
+    z-index: 1;
+}
+.award{
+    p{
+        padding-left:4vw;
+        color:var(--primary);
+    }
+    display: flex;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(fit-content, 1fr));
+}
+.gallery-card{
+    display: flex;
+    margin:2vw;
+    background: #000000;
+}
+.image-description{
+    margin: auto;
+    font-size:2vw;
+    font-family: var(--third);
+    padding:2vw;
+    color: var(--secondary);
+}
+.gallery-img {
+    filter:drop-shadow(0 0 0.2rem #000000);
+    height:50vw;
+    width:50vw;
+    &:hover{
+        animation: fade 1s ease-in-out forwards;
+    }
+}
+
+@keyframes fade {
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity:0.5;
+    }
+}

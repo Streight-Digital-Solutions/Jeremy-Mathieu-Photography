@@ -166,14 +166,16 @@ h1{
     animation-trigger: --t play-once;
 }
 .image-title{
-    visibility: hidden;
+    opacity:0;
     background: #00000052;
     position: absolute;
     text-align: center;
     width:60vw;
     z-index: 2;
     h2{
-        font-size: 4vw;
+        font-family: var(--main);
+        filter:drop-shadow(0 0 0.2rem #000000);
+        font-size: 3vw;
         color: var(--primary);
     }
     
@@ -358,5 +360,13 @@ svg{
         p{
             font-size: 4vw;
         }
+    }
+    .image-title{
+        width:100%;
+        h2{
+            font-size: 4vw;
+
+        }
+    
     }
 }

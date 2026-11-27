@@ -13,12 +13,12 @@ function displayAll(){
 
 
 function displayTitle(){
-    if(imageTitle.style.visibility == "visible"){
+    if(imageTitle.style.opacity == 0){
         // RESOURCES: https://www.youtube.com/watch?v=r1iul4uRFuE
-        gsap.to('.image-title',{ visibility: 'hidden', duration:2})
+        gsap.to('.image-title',{opacity:1, duration:2})
     }
 
     else{
-        gsap.to('.image-title',{ visibility: 'visible', duration:2})
+        gsap.to('.image-title',{ opacity:0, duration:2})
     }
 }

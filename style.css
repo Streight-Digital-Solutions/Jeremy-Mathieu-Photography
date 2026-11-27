@@ -154,6 +154,7 @@ h1{
     gap:1vw;
     grid-template-columns: repeat(auto-fill, minmax(fit-content, 1fr));
 }
+/* RESOURCES: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animation_triggers/Using_scroll-triggered_animations */
 .gallery-card{
     height:fit-content;
     display: flex;
@@ -165,7 +166,7 @@ h1{
     animation-trigger: --t play-once;
 }
 .image-title{
-    display: none;
+    visibility: hidden;
     background: #00000052;
     position: absolute;
     text-align: center;
@@ -194,8 +195,8 @@ h1{
     &:hover{
         animation: fade 1s ease-in-out forwards;
         .image-title{
-            display: block;
-            animation: fadeup 2s;
+            visibility: visible;
+            
         }
     }
    &:active{
@@ -255,6 +256,7 @@ svg{
         opacity:1;
     }
 }
+
 
 @keyframes fadeup {
     0%{

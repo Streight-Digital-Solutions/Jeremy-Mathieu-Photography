@@ -77,6 +77,7 @@ a{
     animation: fadeup 4s forwards;
 }
 .role-wrapper{
+    margin:2vw;
     display: flex;
     height: 6vw;
     align-items: center;
@@ -99,6 +100,10 @@ h1{
     margin:2vw;
     font-family: var(--main);
     color: var(--secondary);
+    animation: fadeup 5s forwards;
+    timeline-trigger-name: --t;
+    timeline-trigger-source: view();
+    animation-trigger: --t play-once;
 }
 /* IMAGES */
 .icon{
@@ -389,7 +394,9 @@ svg{
     }
     .purchase-btn{
         display:block;
-        width: 90%;
+        width: 50%;
+        margin:2vw auto;
+        font-size: 5vw;
         
     }
 }

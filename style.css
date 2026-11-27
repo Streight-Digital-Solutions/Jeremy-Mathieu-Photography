@@ -7,8 +7,7 @@
     /* FONTS */
     --main:"Castoro Titling", serif;
     --second:"WindSong", serif;
-    --third:"Arial", serif;
-     
+    --third:"Arial", serif;  
 }
 
 body,
@@ -16,7 +15,9 @@ html{
     padding:0;
     margin:0;
     height:100%;
-    background-image: linear-gradient(#000000,#4c4c4c);
+    background-image: linear-gradient(#000000, #4c4c4c);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
 }
 nav{
     justify-content: center;
@@ -42,6 +43,7 @@ nav{
 }
 
 h1{
+    font-size: 5vw;
     margin:2vw;
     font-family: var(--main);
     color: var(--secondary);
@@ -79,20 +81,22 @@ h1{
     position:absolute;
     z-index: 1;
     p{
+        font-size:2vw;
         color:var(--secondary);
     }
 }
 .awards-section{
     display: flex;
     margin:4vw;
-    top:60vh;
+    top:50vw;
     position: absolute;
-    width:100%;
+    width:90%;
     z-index: 1;
 }
 .award{
     p{
-        padding-left:4vw;
+        font-size: 2vw;
+        padding:0vw 4vw;
         color:var(--primary);
     }
     display: flex;
@@ -114,19 +118,25 @@ h1{
     color: var(--secondary);
 }
 .gallery-img {
+    cursor:zoom-in;
     filter:drop-shadow(0 0 0.2rem #000000);
     height:50vw;
     width:50vw;
+    transition: transform 1s ease-in-out;
     &:hover{
         animation: fade 1s ease-in-out forwards;
+    }
+   &:active{
+        transform:scale(150%) translate(15vw, 0vw);
+        z-index: 2;
     }
 }
 
 @keyframes fade {
     0%{
-        opacity: 1;
+        opacity: 0.5;
     }
     100%{
-        opacity:0.5;
+        opacity:1;
     }
 }

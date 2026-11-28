@@ -4,11 +4,11 @@
 <svg
    version="1.1"
    id="svg1"
-   width="495.40219"
-   height="495.40219"
-   viewBox="0 0 495.40221 495.40218"
+   width="144"
+   height="144"
+   viewBox="0 0 144.00001 144"
    sodipodi:docname="jeremy_profile_closeup.svg"
-   inkscape:export-filename="jeremy_closeup2.png"
+   inkscape:export-filename="jeremy_closeup.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
    inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
@@ -84,8 +84,8 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:zoom="4.0981709"
-     inkscape:cx="202.89539"
-     inkscape:cy="252.42969"
+     inkscape:cx="12.322571"
+     inkscape:cy="101.14268"
      inkscape:window-width="3840"
      inkscape:window-height="2054"
      inkscape:window-x="2869"
@@ -96,7 +96,7 @@
      inkscape:groupmode="layer"
      inkscape:label="Image"
      id="g1"
-     transform="translate(-766.63972,19.798732)">
+     transform="translate(-944.58846,-165.39677)">
     <image
        width="1600"
        height="1067"
@@ -105,7 +105,7 @@
        id="image1"
        clip-path="url(#clipPath3)"
        style="filter:url(#filter3)"
-       transform="matrix(1.7901576,0,0,1.7901576,-809.10714,-200.98461)" />
+       transform="matrix(0.52534648,0,0,0.52534648,481.47247,111.53395)" />
     <rect
        style="fill:#1b1b1b;fill-opacity:0.667838;stroke:#000000;stroke-width:0.930184"
        id="rect2-8"
@@ -114,10 +114,10 @@
        x="18.513638"
        y="-93.656647" />
     <circle
-       style="fill:#3c3000;fill-opacity:0;stroke-width:3.12377;stroke:#54490e;stroke-opacity:1"
+       style="fill:#3c3000;fill-opacity:0;stroke:#54490e;stroke-width:0.916714;stroke-opacity:1"
        id="path1"
-       r="228.48239"
-       cy="227.90237"
-       cx="1014.3408" />
+       r="67.051315"
+       cy="237.39676"
+       cx="1016.5884" />
   </g>
 </svg>

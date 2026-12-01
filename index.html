@@ -31,250 +31,33 @@
 
     </head>
     <body>
-        <!-- <nav>
-            <a>Home</a>
-            <a>About</a>
-            <a>Contact</a>
-        </nav> -->
-        <div class="all-img" id="all-img" onclick="displayAll();">
-            <img id="item1" src="images/whale.jpg">
-            <img id="item2" src="images/whale.jpg">
-            <img id="item3" src="images/whale.jpg">
-            <img id="item4" src="images/whale.jpg">
-            <img id="item5" src="images/whale.jpg">
-            <img id="item6" src="images/whale.jpg">
-            <img id="item7" src="images/whale.jpg">
-            <img id="item8" src="images/whale.jpg">
-            <img id="item9" src="images/whale.jpg">
-            <img id="item10" src="images/whale.jpg">
-            <img id="item11" src="images/whale.jpg">
-            <img id="item12" src="images/whale.jpg">
-            <img id="item13" src="images/whale.jpg">
-            <img id="item14" src="images/whale.jpg">
-            <img id="item15" src="images/whale.jpg">
-            <img id="item16" src="images/whale.jpg">
-            <img id="item17" src="images/whale.jpg">
-            <img id="item18" src="images/whale.jpg">
-        </div>
-        <div class="profile-quote">
-            <h1 class="name">Jeremy Mathieu</h1>
-            <div class="role-wrapper">
-                <h2 class="role-title">Photographer</h2>
-                <h3 class="pipe">|</h3>
-                <h2 class="role-title">Guide</h2>
-                <h3 class="pipe">|</h3>
-                <h2 class="role-title">Filmmaker</h2>
-            </div>
-            <div class="profile-details">
-                <p>Jeremy made the Pacific Northwest his home in 2019, 
-                    relocating from France to Načiks / Tofino.
-                    <br>
-                    <br>
-                    His work draws inspiration from the region’s 
-                    wild landscapes and living ecosystems, exploring
-                     the quiet connections between land, water, human
-                      and wildlife.
-                </p>
-            </div>
-        </div>
-        <div class="awards-section">
-            <div class="award">
-                <img class="icon" src="icons/camera-icon.svg"></img>
-                <p>Canadian Geographic, Nat Geo Travel, The Narwhal</p>
-            </div>
-            <div class="award">
-                <img class="icon" src="icons/video-roll-icon.svg"></img>
-                <p>Director of <a href="https://www.primevideo.com/-/fr/detail/Salmon-Secrets/0QUNNZJZ9BRPHBJI1NUWNI9WTN">Salmon Secrets</a>, 
-                    an award-winning documentary produced by <a href="https://clayoquotaction.org/">Clayoquot Action</a></p>
-            </div>
-        </div>
-        <img class="profile-img" src="images/jeremy_profile3.png"></img>
-
+        <ul class="main-menu">
+            <li id="link1"><a class="active" href="index.html">Catalogues</a>
+                <ul class="secondary-menu">
+                    <li><a href="exhibition.html">Exhibition</a></li>
+                    <li><a href="rainforest.html">Rainforest Secrets</a></li>
+                    <li><a href="ocean.html">Ocean</a></li>
+                </ul>
+            </li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
         <section>
-            <h1>Exhibition Catalogue</h1>
-            <div class="gallery">
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Orca Heart</h2></div>
-                    <img class="gallery-img" src="images/whale.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>I photographed these orca in the fading light, just 
-                            after sunset. It was my very first encounter with a 
-                            killer whale. 
-                            <br>
-                            <br>
-                            I was mesmerized by the sound of their 
-                            breaths—rising and falling, soft clouds of life, as the
-                             pod moved in calm, fluid circles around the small boat 
-                             I was in. 
-                             <br>
-                             <br>
-                             That first encounter left me spellbound, 
-                             filling me with a deep, enduring longing to witness 
-                             these magnificent creatures again.</p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
+            <div class="gallery2">
+                <div class="gallery-card2">
+                    <div class="image-title2" id="image-title2" ><h2>Exhibition</h2></div>
+                    <img class="gallery-img2" src="images/whale.jpg" onmouseenter="displayTitle2();"></img>
                 </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Hybrid Encounter</h2></div>
-                    <img class="gallery-img" src="images/fish.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>I photographed this scene from the bow of a 
-                            sailboat as a group of porpoises began to play
-                             in the waves created by our passage. 
-                             <br>
-                             <br>
-                             They moved effortlessly through the water, appearing and 
-                             disappearing in the dark surface of the ocean. 
-                             Among them was a remarkably rare individual—a hybrid 
-                             between a harbour porpoise and a Dall’s porpoise—its 
-                             unusually pale body briefly glowing against the surrounding
-                            blackness. 
-                              <br>
-                              <br>
-                            In that contrast of light and shadow, the ocean
-                            felt vast and alive, and I felt privileged to witness such 
-                            an unexpected and fleeting presence.</p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
+                <div class="gallery-card2">
+                    <div class="image-title2" id="image-title2" ><h2>Rainforest Secrets</h2></div>
+                    <img class="gallery-img2" src="images/eagle.jpg" onmouseenter="displayTitle2();"></img>
                 </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Eye Contact</h2></div>
-                    <img class="gallery-img" src="images/bear.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="img-title"></div>
-                    <div class="image-description">
-                        <p>I was standing still along a salmon-bearing river. 
-                            From the forest edge, a black bear emerged and slowly
-                             made its way toward me, focused on the current and the
-                              life it carried.                               <br>
-                              <br>Though the distance between us narrowed,
-                               I remained calm and observant, safely positioned behind 
-                               a protective barrier, witnessing a fleeting moment of 
-                               trust between us.</p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
-                </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Rain Forest</h2></div>
-                    <img class="gallery-img" src="images/mountains.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>I took this photograph just after the rain passed through
-                             this old-growth forest. Mist lingered between the trees,
-                              softening their outlines and settling into the damp air 
-                              of the temperate rainforest.                               <br>
-                              <br>Everything felt hushed and 
-                              suspended, as if the forest was exhaling after the storm.
-                               Standing there, surrounded by dripping leaves and dark trunks,
-                                I was drawn into a moment of quiet presence—where moisture,
-                                 light, and silence briefly reshaped the landscape.</p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
-                </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Rooted</h2></div>
-                    <img class="gallery-img" src="images/bear2.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>While I was waiting along a salmon river at low tide, the 
-                            land briefly reveals its hidden forms. A black bear passed 
-                            beneath the sprawling roots of an ancient tree, its dark 
-                            silhouette woven into wood, water, and earth.                               <br>
-                              <br>It paused there, 
-                            long enough for our eyes to meet. In that suspended moment,  
-                            time loosened its grip—an unspoken exchange before the bear 
-                            slipped back into the rhythm of the wild.</p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
-                </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Bear Nap</h2></div>
-                    <img class="gallery-img" src="images/bear3.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>I observed this black bear resting on a fallen tree above a 
-                            salmon river for a long time. Curled against the trunk of a 
-                            fallen tree, it slept there deliberately, claiming a vantage 
-                            point shaped by instinct and patience.
-                              <br>
-                              <br>
-                            From that elevated perch, 
-                            the bear seemed to listen even in its sleep, waiting for the river
-                             to offer the right moment to catch a salmon. Above the moving water, 
-                             suspended between rest and readiness, it embodied the quiet intelligence 
-                             of survival.</p>
-
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
-                </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Orca Pod</h2></div>
-                    <img class="gallery-img" src="images/whales.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>I photographed this transient orca pod (T068Cs) as they moved through
-                             the waters of Clayoquot Sound. Among them was a newborn, surfacing
-                              for the first time with the group—its small body close to its mother,
-                               tentative and full of life. 
-                              <br>
-                              <br>
-                               Witnessing that first appearance filled 
-                               me with a quiet, overwhelming joy. In those cold, dark waters, the 
-                               presence of new life felt like a rare and fragile promise, carried 
-                               forward by the steady rhythm of the pod. Indigenous peoples say that 
-                               observing an orca carries the power to heal. Watching them, I couldn’t
-                                help but wonder if the joy they awaken—the deep, unspoken lift of the 
-                                spirit—is not, in itself, the most powerful medicine on Earth. </p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
-                </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Spirit of the Forest</h2></div>
-                    <img class="gallery-img" src="images/bear-white.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>I spent several days along this river in Gitga’at territory, waiting patiently,
-                             camera in hand, hoping for a glimpse of a Spirit bear—perhaps the rarest in the
-                              world. Hours passed in silence until finally, it appeared. 
-                              <br>
-                              <br>
-                              As it moved with
-                               quiet grace along the water’s edge, a single shaft of light pierced the forest
-                                canopy, illuminating the bear in a quiet, almost sacred glow. In that fleeting
-                                 moment, I felt the weight of its presence, the pulse of the river, and the
-                                  deep, unspoken interconnectedness of this land. I knew I was witnessing
-                                   something extraordinary.. </p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
-                </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Cloud Bath</h2></div>
-                    <img class="gallery-img" src="images/seal.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        <p>I photographed this scene from the air during the herring spawning season, when
-                             the coastline is transformed for just a few hours. A sea lion swam through a milky
-                              cloud of herring spawn, its movement cutting gentle paths through the water. 
-                              <br>
-                              <br>
-                              The ocean was briefly alive with pale, drifting forms, like clouds suspended beneath
-                               the surface. In that fleeting moment, I witnessed a rare and intimate pulse of life—one
-                                that colors the coast and then quietly fades back into the sea. </p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
-                    
-                    
-                </div>
-                <div class="gallery-card">
-                    <div class="image-title" id="image-title" ><h2>Foggy Wings</h2></div>
-                    <img class="gallery-img" src="images/eagle.jpg" onmouseenter="displayTitle();"></img>
-                    <div class="image-description">
-                        
-                        <p>I photographed this moment from my kayak on a fog-filled morning. As I paddled quietly through
-                             the mist, I noticed a bald eagle perched on a branch, its silhouette emerging from the grey stillness. 
-                              <br>
-                              <br>
-                              We observed each other for a brief moment, suspended in silence, before it lifted off. The eagle
-                               flew parallel to the two branches beside it, wings cutting clean lines through the fog, and then
-                                disappeared into the whiteness, leaving the water and the morning unchanged. </p>
-                        <button class="purchase-btn"><a href="">Purchase</a></button>
-                    </div>
+                <div class="gallery-card2">
+                    <div class="image-title2" id="image-title2" ><h2>Ocean Life</h2></div>
+                    <img class="gallery-img2" src="images/seal.jpg" onmouseenter="displayTitle2();"></img>
                 </div>
             </div>
-        </section>
+        <section>
         <footer>
             <div class="socials">
                 <div class="social-icon">
@@ -287,7 +70,6 @@
             <div class="copyright">
                 <p>@Copyright of Jeremy Mathieu <br> All Rights Reserved</p>
             </div>
-            
         </footer>
 
     </body>

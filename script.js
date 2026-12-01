@@ -1,5 +1,6 @@
 const allImages = document.getElementById('all-img');
 const imageTitle = document.getElementById('image-title');
+const imageTitle2 = document.getElementById('image-title2');
 
 function displayAll(){
     if (allImages.style.display == "none"){
@@ -11,7 +12,6 @@ function displayAll(){
     
 }
 
-
 function displayTitle(){
     if(imageTitle.style.opacity == 0){
         // RESOURCES: https://www.youtube.com/watch?v=r1iul4uRFuE
@@ -21,4 +21,53 @@ function displayTitle(){
     else{
         gsap.to('.image-title',{ opacity:0, duration:2})
     }
+}
+
+function displayTitle2(){
+    if(imageTitle2.style.opacity == 0){
+        // RESOURCES: https://www.youtube.com/watch?v=r1iul4uRFuE
+        gsap.to('.image-title2',{opacity:1, duration:2})
+    }
+    else{
+        gsap.to('.image-title2',{ opacity:0, duration:2})
+    }
+}
+
+
+
+// REOURCES:https://www.youtube.com/watch?v=F_p4LWpBNfw
+let images = document.querySelectorAll('img');
+let wrapper = document.getElementById('img-wrap')
+let overlay = document.getElementById('overlay');
+let close = document.querySelector("span");
+
+images.forEach((img, index)=> {
+    img.addEventListener('click', () => {
+        openOverlay(`images/ocean/${index}.jpg`)
+    });
+});
+
+close.addEventListener('click', () => overlay.style.display='none');
+
+function openOverlay(pic) {
+    overlay.style.display ='flex';
+    wrapper.style.display= 'flex';
+    wrapper.src=pic;
+}
+let wrapper2 = document.getElementById('img-wrap2')
+let overlay2 = document.getElementById('overlay2');
+
+
+images.forEach((img, index)=> {
+    img.addEventListener('click', () => {
+        openOverlay2(`images/forest/${index}.jpg`)
+    });
+});
+
+close.addEventListener('click', () => overlay2.style.display='none');
+
+function openOverlay2(pic) {
+    overlay2.style.display ='flex';
+    wrapper2.style.display= 'flex';
+    wrapper2.src=pic;
 }

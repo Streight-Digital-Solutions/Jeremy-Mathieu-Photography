@@ -331,7 +331,6 @@ span{
 
 .gallery-img2 {
     border-radius: 5vw;
-    cursor:zoom-in;
     filter:drop-shadow(0 0 0.2rem #000000);
     height:50%;
     width:100%;
@@ -342,12 +341,10 @@ span{
             visibility: visible;
         }
     }
-   &:active{
-        transform:scale(110%) translate(0vw, 0vw);
-        z-index: 2;
-    }
 }
-
+.other-collection{
+    height:100%;
+}
 .image-title2{
     position: absolute;
     margin:0 10%;

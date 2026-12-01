@@ -130,6 +130,7 @@ html{
     margin:2vw;
     font-family: var(--main);
     color: var(--secondary);
+    text-align: center;
     &:hover{
         color: var(--primary);
     }
@@ -137,7 +138,7 @@ html{
 }
 
 .role-wrapper{
-    margin:2vw auto;
+    margin:2vw;
     display: flex;
     height: 6vw;
     justify-content: center;
@@ -190,7 +191,7 @@ h1{
     h2{
         margin:2vw;
         font-size: 2vw;
-        color:var(--quaternary);
+        color:var(--secondary);
     }
     position: absolute;
     width: 60%;

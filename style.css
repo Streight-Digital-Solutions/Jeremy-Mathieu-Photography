@@ -91,13 +91,15 @@ html{
 }
 
 .link{
-    color: var(--primary);
-    text-decoration: none;
+    color: var(--secondary);
+    text-decoration: underline;
     &:hover{
         color: var(--primary);
     }
 }
-
+h4{
+    color:#363535
+}
 .purchase-btn{
     a{
         color:#ffffff;
@@ -155,7 +157,7 @@ html{
     color:var(--secondary);
     display: flex;
     &:hover{
-        color: var(--primary)
+        color: var(--primary);
     }
 }
 
@@ -173,13 +175,18 @@ h1{
 
 /* IMAGES */
 .icon{
-    height:7vw;
-    width:7vw;
+    height:3vw;
+    width:3vw;
 }
 
 .profile-img{
+    position: absolute;
+    aspect-ratio: 16/11;
+    margin:0;
+    padding:0;
     width: 100%;
-    z-index: -1;
+    height:fit-content;
+    z-index: 0;
 }
 
 .profile-quote{
@@ -193,32 +200,32 @@ h1{
         font-size: 2vw;
         color:var(--secondary);
     }
-    position: absolute;
+    position: relative;
     width: 60%;
     margin:2vw;
-    padding:5vw 0vw;
-    z-index: 0;
+    padding-bottom:2vw;
+    z-index: 1;
     animation: fadeup 4s forwards;
 }
 
 .profile-details{
     width:100%;
+    height:fit-content;
     padding:2vw;
     margin: 0vw;
     background: var(--tertiary-opacity);
-    position:absolute;
+    position:relative;
     z-index: 1;
     p{
-        font-size:1.4vw;
+        font-size:1.5vw;
         color:var(--secondary);
     }
 }
 
 .awards-section{
     display: flex;
-    margin:4vw;
-    top:60vw;
-    position: absolute;
+    margin:2vw;
+    position: relative;
     width:90%;
     z-index: 1;
     animation: fadeup 4s forwards;
@@ -229,9 +236,9 @@ h1{
     p{
         background: #0000004b;
         border-radius: 5vw;
-        font-size: 2vw;
+        font-size: 1.5vw;
         margin:1vw;
-        padding:1vw 4vw;
+        padding:0vw 4vw;
         color:var(--primary);
     }
     display: flex;
@@ -478,7 +485,7 @@ footer{
     align-items: center;
     width: 80%;
     padding:1vw 0vw;
-    height:fit-content;
+    height:9vw;
     justify-content: center;
     display:flex;
     margin: 0vw auto;
@@ -511,10 +518,10 @@ footer{
 }
 
 .social-icon img{
-    padding:2vw;
+    padding:1vw;
     fill:#000000;
-    width:3vw;
-    height:3vw;
+    width:2vw;
+    height:2vw;
 }
 /*----------------------------------------------------------------------------------------------------------------*/
 /*--------------------------------------------   CONTACT FORM  ---------------------------------------------------*/
@@ -614,9 +621,17 @@ textarea,input{
     *{
         max-width: 900px;
     }
+
+    body,html{
+        width: 600px;
+        height:100vh;
+        width: 100%;
+    }
+
     .overlay,.overlay2{
         overflow-x: scroll;
     }
+
     .img-wrap img{
         justify-content: center;
         align-items: center;
@@ -636,72 +651,85 @@ textarea,input{
         margin:0 auto;
         width: fit-content;
         overflow-x: visible;
-        
     }
+
     .main-menu{
         height: 8vw;
         a{
             font-size: 4vw;
-        }
-        
+        } 
     }
-    h1{
-        margin-top:5vw;
-        font-size: 5vw;
-    }
-    .profile-quote{
-        h1{
-            font-size: 10vw;
-            font-family: var(--second);
-            color:var(--secondary)
-        }
-        h2{
-            margin:8vw;
-            font-size: 3vw;
-            color:#6b6b6b;
-        }
-        position: absolute;
-        width: 100%;
-        padding:5vw 0vw;
-        z-index: 0;
 
-    }
     .profile-img{
-        margin:0;
+        justify-content: center;
+        align-items: center;
         padding:0;
-        height:60%;
-        width:100%;
+        position: relative;
+        margin:4vw auto 0vw 4vw;
+        border-radius: 5vw;
+        width: 90%;
+        padding:0;
+        z-index: 0;
     }
  
-    .role-wrapper{
-        align-items: center;
+    .profile-quote{
         justify-content: center;
-        text-align: center;
-        padding:0;
-        display: flex;
-        height: 6vw;
-        width:100%;
-    }
-    .profile-details{
-        margin-top:5vw;
-        p{
-            font-size: 3vw;
+        position: relative;
+        margin:0;
+        padding: 4vw 0vw 0vw 0vw;
+        height:fit-content;
+        width: 100%;
+        z-index:0;
+        h1{
+            width: 100%;
+            padding: 0vw;
+            height: fit-content;
+            font-size: 10vw;
+            margin:0;
+            filter:drop-shadow(0 0 0.4rem #000000)
         }
-        width: 90%;
-    }
 
-    .pipe{
-        width:100%;
-        padding: 0%;
-        font-size: 4vw;
-        color: var(--secondary);
+        .role-wrapper{
+            margin:0;
+            padding:0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width:100%;
+
+            h2{
+                font-size: 4vw;
+                justify-content: center;
+                margin:2vw;
+                color:#363535;
+                padding: 2vw;
+            }
+            .pipe{
+                width: fit-content;
+            }
+        }
+
+        .profile-details{
+            height:100%;
+            position:relative;
+            width:95%;
+            p{
+                font-size: 5vw;
+            }
+        }
     }
 
     .awards-section{
+        background: #000000;
+        width: 100%;
+        height:fit-content;
         display:block;
-        position:absolute;
-        top:39%;
+        position:relative;
+        padding: 0;
+        margin:0;
+        z-index: 0;
     }
+
     .award{
                 
         padding:2vw;
@@ -710,24 +738,20 @@ textarea,input{
             font-size: 3vw;
         }
     }
-    .role-title{
-        padding: 0%;
-        width: 100%;
-        display: flex;
-        &:hover{
-            color: var(--primary)
-        }
-    }
+
     .icon{
         justify-content: center;
         align-items: center;
     }
+
     .gallery{
         gap:4vw;
     }
+
     .gallery-card{
         display:block;
     }
+
     .gallery-img{
         cursor:none;
         width:100%;
@@ -737,13 +761,17 @@ textarea,input{
             z-index: 2;
         }
     }
+
     p{
         font-size:4vw;
     }
+
     footer{
+        position:relative;
         padding:2vw 0vw;
         height:fit-content;
     }
+
     .social-icon{
         justify-content: center;
         border-radius: 30vw;
@@ -757,10 +785,12 @@ textarea,input{
             width:6vw;
         }
     }
+
     .socials{
         padding: 0vw;
         height:10vh;
     }
+
     .social-icon{
         height:fit-content;
         padding: 2vw;
@@ -770,38 +800,68 @@ textarea,input{
         
         }
     }
+
     .copyright{
         p{
             font-size: 4vw;
         }
     }
+
     .image-title{
         width:100%;
         h2{
             font-size: 4vw;
-
         }
-    
     }
+
     .purchase-btn{
         display:block;
         width: 50%;
         height:7vw;
         margin:2vw auto;
-        font-size: 5vw;
-        
+        font-size: 5vw;  
     }
+
     .image-title2 h2{
         margin-top:2vw;
         height:fit-content;
         font-size: 5vw;
     }
+
     .gallery-img2{
         width: 95%;
         padding:2vw;
     }
+
     .gallery2{
         gap:2vw;
         grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+    }
+
+    .submit-button,
+    .form-headings{
+        font-size: 6vw;
+    }
+
+    .submit-button{
+        margin:2vw;
+    }
+
+    form{
+        padding-bottom: 4vw;
+        width:100%;
+        height:80vh;
+    }
+    input{
+
+    }
+    input,textarea{
+        font-family: 'Arial', monospace;
+        font-size: 5vw;
+        
+    }
+
+    textarea{
+        height:20vw;
     }
 }

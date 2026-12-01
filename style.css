@@ -100,7 +100,7 @@ html{
 
 .purchase-btn{
     a{
-        color:#000000;
+        color:#ffffff;
     }
     border-radius: 2vw;
     border:none;
@@ -639,7 +639,7 @@ textarea,input{
         
     }
     .main-menu{
-        
+        height: 8vw;
         a{
             font-size: 4vw;
         }
@@ -741,12 +741,25 @@ textarea,input{
         font-size:4vw;
     }
     footer{
-        padding:8vw 0vw;
+        padding:2vw 0vw;
         height:fit-content;
     }
+    .social-icon{
+        justify-content: center;
+        border-radius: 30vw;
+        padding: 1vw;
+        height:fit-content;
+        width:fit-content;
+        img{
+            
+            padding: 1vw;
+            height:6vw;
+            width:6vw;
+        }
+    }
     .socials{
-        padding: 6vw;
-        height:10vw;
+        padding: 0vw;
+        height:10vh;
     }
     .social-icon{
         height:fit-content;
@@ -777,5 +790,18 @@ textarea,input{
         margin:2vw auto;
         font-size: 5vw;
         
+    }
+    .image-title2 h2{
+        margin-top:2vw;
+        height:fit-content;
+        font-size: 5vw;
+    }
+    .gallery-img2{
+        width: 95%;
+        padding:2vw;
+    }
+    .gallery2{
+        gap:2vw;
+        grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
     }
 }

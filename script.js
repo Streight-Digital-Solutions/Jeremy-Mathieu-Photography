@@ -43,7 +43,7 @@ let close = document.querySelector("span");
 
 images.forEach((img, index)=> {
     img.addEventListener('click', () => {
-        openOverlay(`images/ocean/${index}.jpg`)
+        openOverlay(`images/ocean/${index}.png`)
     });
 });
 
@@ -60,7 +60,7 @@ let overlay2 = document.getElementById('overlay2');
 
 images.forEach((img, index)=> {
     img.addEventListener('click', () => {
-        openOverlay2(`images/forest/${index}.jpg`)
+        openOverlay2(`images/forest/${index}.png`)
     });
 });
 

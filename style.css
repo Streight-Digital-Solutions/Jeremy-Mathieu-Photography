@@ -318,7 +318,26 @@ span{
     height:fit-content;
 }
 
+.image-title2{
+    position: absolute;
+    margin:1vw 10%;
+    width:80%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5vw;
+    opacity:0;
+    background: #00000052;
+    text-align: center;
+    z-index: 2;
+    h2{
+        font-family: var(--main);
+        filter:drop-shadow(0 0 0.2rem #000000);
+        font-size: 2vw;
+        color: var(--primary);
+    } 
+}
 .gallery-card2{
+    justify-content: center;
     border-radius: 5vw;
     padding:1vw;
     width: fit-content;
@@ -348,25 +367,6 @@ span{
 
 .other-collection{
     height:100%;
-}
-
-.image-title2{
-    position: absolute;
-    margin:0 10%;
-    width:80%;
-    align-items: center;
-    justify-content: center;
-    border-radius: 5vw;
-    opacity:0;
-    background: #00000052;
-    text-align: center;
-    z-index: 2;
-    h2{
-        font-family: var(--main);
-        filter:drop-shadow(0 0 0.2rem #000000);
-        font-size: 2vw;
-        color: var(--primary);
-    } 
 }
 
 /*-------------------------------------------------------*/
@@ -410,24 +410,6 @@ span{
     }
 }
 
-.image-title3{
-    position: absolute;
-    margin:0 10%;
-    width:80%;
-    align-items: center;
-    justify-content: center;
-    border-radius: 5vw;
-    opacity:0;
-    background: #00000052;
-    text-align: center;
-    z-index: 2;
-    h2{
-        font-family: var(--main);
-        filter:drop-shadow(0 0 0.2rem #000000);
-        font-size: 2vw;
-        color: var(--primary);
-    } 
-}
 
 /* RESOURCES: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animation_triggers/Using_scroll-triggered_animations */
 .gallery-card{

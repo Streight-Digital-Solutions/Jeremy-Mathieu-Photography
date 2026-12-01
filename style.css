@@ -342,9 +342,11 @@ span{
         }
     }
 }
+
 .other-collection{
     height:100%;
 }
+
 .image-title2{
     position: absolute;
     margin:0 10%;
@@ -363,8 +365,6 @@ span{
         color: var(--primary);
     } 
 }
-
-
 
 /*-------------------------------------------------------*/
 
@@ -625,8 +625,16 @@ textarea,input{
 }
 
 @media screen and (max-width:600px){
+    .main-menu{
+        
+        a{
+            font-size: 4vw;
+        }
+        
+    }
     h1{
         margin-top:5vw;
+        font-size: 5vw;
     }
     .profile-quote{
         h1{

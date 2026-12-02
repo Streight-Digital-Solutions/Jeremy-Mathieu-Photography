@@ -39,35 +39,55 @@ function displayTitle2(){
 let images = document.querySelectorAll('img');
 let wrapper = document.getElementById('img-wrap')
 let overlay = document.getElementById('overlay');
-let close = document.querySelector("span");
-
-images.forEach((img, index)=> {
-    img.addEventListener('click', () => {
-        openOverlay(`images/ocean/${index}.png`)
-    });
-});
-
-close.addEventListener('click', () => overlay.style.display='none');
+let wrapper2 = document.getElementById('img-wrap2')
+let overlay2 = document.getElementById('overlay2');
+let close = document.querySelector('#close');
+let right = document.querySelector('#right');
+let left = document.querySelector('#left');
 
 function openOverlay(pic) {
     overlay.style.display ='flex';
     wrapper.style.display= 'flex';
     wrapper.src=pic;
 }
-let wrapper2 = document.getElementById('img-wrap2')
-let overlay2 = document.getElementById('overlay2');
-
-
-images.forEach((img, index)=> {
-    img.addEventListener('click', () => {
-        openOverlay2(`images/forest/${index}.png`)
-    });
-});
-
-close.addEventListener('click', () => overlay2.style.display='none');
 
 function openOverlay2(pic) {
     overlay2.style.display ='flex';
     wrapper2.style.display= 'flex';
     wrapper2.src=pic;
 }
+
+images.forEach((img, index)=> {
+    img.addEventListener('click', () => {
+        openOverlay(`images/ocean/${index}.png`)
+        right.addEventListener('click', () => {
+            index ++
+            openOverlay(`images/ocean/${index}.png`)
+        });
+        left.addEventListener('click', () => {
+            index --
+            openOverlay(`images/ocean/${index}.png`)
+        });
+    });
+});
+
+images.forEach((img, index)=> {
+    img.addEventListener('click', () => {
+        openOverlay2(`images/forest/${index}.png`)
+        right.addEventListener('click', () => {
+            index ++
+            openOverlay2(`images/forest/${index}.png`)
+        });
+        left.addEventListener('click', () => {
+            index --
+            openOverlay2(`images/forest/${index}.png`)
+        });
+    });
+});
+
+close.addEventListener('click', () => overlay.style.display='none');
+close.addEventListener('click', () => overlay2.style.display='none');
+
+
+
+

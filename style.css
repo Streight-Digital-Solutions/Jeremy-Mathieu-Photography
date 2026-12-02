@@ -286,7 +286,6 @@ h1{
     align-self: center;
     width:100%;
     margin:0 auto;
-    
 }
 
 .img-wrap,
@@ -296,27 +295,35 @@ h1{
     display: none;
 }
 
-span{
-    #close{
-        right:0;
-    }
+#close,#right,#left{
     top:0;
     margin:4vw;
+    background: #00000077;
     position: absolute;
-    color:#838383;
+    color:#515151;
     padding:2vw;
-    border: solid 1vw #000000;
-    border-radius: 5vw;
-    #right{
-        top:9vw;
-    }
-    #left{
-        left:0;
-    }
+    border: solid 1vw #0000003b;
+    border-radius: 5vw; 
     &:hover{
         color:#f3eded;
         border: solid 1vw #f7f6f6;
-    }
+    } 
+}
+
+#close{
+    right:0;
+}
+
+#right,#left{
+    top:50%;
+}
+
+#right{
+    right:0;
+}
+
+#left{
+    left:0;
 }
 
 .gallery{
@@ -656,6 +663,10 @@ textarea,input{
         width: 100%;
     }
 
+    h1{
+        font-size: 8vw;
+    }
+
     .overlay,.overlay2{
         overflow-x: scroll;
     }
@@ -868,6 +879,10 @@ textarea,input{
     }
 
     .gallery2{
+        gap:2vw;
+        grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+    }
+    .gallery3{
         gap:2vw;
         grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
     }

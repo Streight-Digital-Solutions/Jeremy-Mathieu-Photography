@@ -297,14 +297,22 @@ h1{
 }
 
 span{
+    #close{
+        right:0;
+    }
     top:0;
-    right:0;
     margin:4vw;
     position: absolute;
     color:#838383;
     padding:2vw;
     border: solid 1vw #000000;
     border-radius: 5vw;
+    #right{
+        top:9vw;
+    }
+    #left{
+        left:0;
+    }
     &:hover{
         color:#f3eded;
         border: solid 1vw #f7f6f6;
@@ -847,7 +855,7 @@ textarea,input{
         height:fit-content;
         font-size: 5vw;
     }
-    
+
     .image-title3 h2{
         margin-top:2vw;
         height:fit-content;

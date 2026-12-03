@@ -32,6 +32,11 @@ html{
     background-repeat: no-repeat;
 }
 
+.backdrop{
+    position: absolute;
+    z-index: 0;
+}
+
 .main-menu{
     margin:0vw;
     padding:0vw;
@@ -41,6 +46,7 @@ html{
     height:5vw;
     background: linear-gradient(#fbf9f9,#c0bfbf,#d0cfcf);
     z-index: 2;
+    position: relative;
 
     li{
         width: 30vw;
@@ -58,7 +64,7 @@ html{
     }
 
     ul{
-        transition:display 5s;
+        transition:display 2s;
     }
 
     a{  
@@ -167,7 +173,7 @@ h1{
     margin:2vw;
     font-family: var(--main);
     color: var(--main-font-color);
-    animation: fadeup 5s forwards;
+    animation: fadeup 2s forwards;
     timeline-trigger-name: --t;
     timeline-trigger-source: view();
     animation-trigger: --t play-once;
@@ -387,7 +393,7 @@ h1{
     display: flex;
     margin:0.5vw;
     background: var(--tertiary);
-    animation: fadeup 5s forwards;
+    animation: fadeup 2s forwards;
     timeline-trigger-name: --t;
     timeline-trigger-source: view();
     animation-trigger: --t play-once;
@@ -430,7 +436,7 @@ h1{
     display: flex;
     margin:0.5vw;
     background: var(--tertiary);
-    animation: fadeup 5s forwards;
+    animation: fadeup 2s forwards;
     timeline-trigger-name: --t;
     timeline-trigger-source: view();
     animation-trigger: --t play-once;
@@ -459,7 +465,7 @@ h1{
     display: flex;
     margin:2vw;
     background: var(--tertiary);
-    animation: fadeup 5s forwards;
+    animation: fadeup 2s forwards;
     timeline-trigger-name: --t;
     timeline-trigger-source: view();
     animation-trigger: --t play-once;
@@ -562,25 +568,33 @@ footer{
 /*--------------------------------------------   CONTACT FORM  ---------------------------------------------------*/
 /*----------------------------------------------------------------------------------------------------------------*/
 .contact-section{
-  height:auto;
-  padding-top: 0;
-  text-align: center;
-  display: block;
-  justify-items: center;
-  align-items: center;
-  align-content: center;
+    height:auto;
+    padding-top: 0;
+    text-align: center;
+    display: block;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+    z-index:1;
 }
 
 form{
-  text-align: center;
-  display: block;
-  justify-items: center;
-  background-color: #ffffff5d;
-  margin: 1vw;
-  border-radius: 10px;
-  align-items: center;
-  align-content: center;
-  width:90%;
+    position: relative;
+    text-align: center;
+    display: block;
+    justify-items: center;
+    background-color: #ffffff5d;
+    margin: 3vw;
+    border-radius: 10px;
+    align-items: center;
+    align-content: center;
+    width:90%;
+    z-index:1;
+    padding:1vw;
+    h4{
+        color:white;
+        padding: 2vw;;
+    }
 }
 
 input,textarea{
@@ -696,7 +710,14 @@ textarea,input{
         height: 8vw;
         a{
             font-size: 4vw;
-        } 
+        }
+        #link1{
+            &:hover{
+                .secondary-menu{
+                    display:none;
+                }
+            }
+        }
     }
 
     .profile-img{
@@ -729,7 +750,7 @@ textarea,input{
         }
 
         .role-wrapper{
-            margin:0;
+            margin:4vw 0vw;
             padding:0;
             display: flex;
             align-items: center;
@@ -867,10 +888,14 @@ textarea,input{
         font-size: 5vw;
     }
 
-    .image-title3 h2{
-        margin-top:2vw;
+    #image-title3 {
+        margin-top:5vw;
+        padding: 0;
         height:fit-content;
-        font-size: 5vw;
+        h2{
+            font-size: 5vw;
+        }
+        
     }
 
     .gallery-img2{
@@ -910,4 +935,5 @@ textarea,input{
     textarea{
         height:20vw;
     }
+
 }

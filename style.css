@@ -103,9 +103,11 @@ html{
         color: var(--primary);
     }
 }
+
 h4{
     color:#363535
 }
+
 .purchase-btn{
     a{
         color:#ffffff;
@@ -400,7 +402,8 @@ h1{
 }
 
 .gallery-img2 {
-    border-radius: 5vw;
+    aspect-ratio: 16/9;
+    border-radius: 4vw;
     filter:drop-shadow(0 0 0.2rem #000000);
     height:50%;
     width:100%;
@@ -443,7 +446,8 @@ h1{
 }
 
 .gallery-img3 {
-    border-radius: 5vw;
+    aspect-ratio: 16/9;
+    border-radius: 4vw;
     cursor:zoom-in;
     filter:drop-shadow(0 0 0.2rem #000000);
     height:50%;
